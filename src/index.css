@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Plus Jakarta Sans', sans-serif;
+  --animate-spin-slow: spin 20s linear infinite;
+  --animate-border-pulse: border-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+
+  @keyframes border-pulse {
+    0%, 100% {
+      border-color: rgba(244, 63, 94, 0.2);
+      box-shadow: 0 0 0 0 rgba(244, 63, 94, 0);
+    }
+    50% {
+      border-color: rgba(244, 63, 94, 0.7);
+      box-shadow: 0 0 12px 1px rgba(244, 63, 94, 0.15);
+    }
+  }
+}
+
+
