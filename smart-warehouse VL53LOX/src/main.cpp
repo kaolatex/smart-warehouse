@@ -10,18 +10,7 @@
 #include <LittleFS.h>
 #include <esp_task_wdt.h>
 #include <vector>
-
-// ==========================================
-// 🔴 โปรดระบุชื่อ Wi-Fi และรหัสผ่านของคุณตรงนี้
-// ==========================================
-#define WIFI_SSID     "3bb_2.4GHz"
-#define WIFI_PASSWORD "12345678"
-
-// ==========================================
-// 🔴 ตั้งค่า LINE Messaging API Credentials
-// ==========================================
-#define LINE_CHANNEL_ACCESS_TOKEN "PzbY2OX8RBbi3Iqm3YhZJvcEpAlPxlL0B0pnOuqJHYu5w3BG7GtPT3b7rUpevba5ZcTLwnXPz9ecd8MFyAyuJilBZU+qiqMDJhaFvRGCIRr7hDG8O5zkMZ8CnCrJFC+Fmxr2kvstSbzjExwTLcZZdwdB04t89/1O/w1cDnyilFU="
-#define LINE_USER_ID  "Uf187bef05add09ccf87dff1a90b1a86f"
+#include "secrets.h"
 
 // พอร์ตของ WebSocket / HTTP Server
 #define WS_PORT 80

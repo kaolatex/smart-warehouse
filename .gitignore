@@ -24,3 +24,7 @@ dist-ssr
 *.sw?
 
 .vercel
+
+# ESP32 Configuration secrets
+**/secrets.h
+smart-warehouse VL53LOX/src/secrets.h
